@@ -1,4 +1,4 @@
-# Mẫu Tham Khảo & Ví Dụ Thực Tế — AI Báo Chí
+# Mẫu Tham Khảo & Ví Dụ Thực Tế - AI Báo Chí
 
 ## Mẫu 1: Khung Thông Cáo Báo Chí (Press Release Chuẩn PR Tại Việt Nam)
 
@@ -9,7 +9,7 @@
 # [TIÊU ĐỀ CHÍNH: Trực diện sự kiện/con số mới, dưới 16 chữ]
 ## [Tiêu đề phụ (tùy chọn): Bổ sung ý nghĩa hoặc quy mô]
 
-**[TỈNH/THÀNH PHỐ], ngày [DD] tháng [MM] năm [YYYY]** – **[Sapo 5W1H: 35-55 chữ, trả lời Ai, Làm gì, Ở đâu, Khi nào, Tại sao/Bằng cách nào].**
+**[TỈNH/THÀNH PHỐ], ngày [DD] tháng [MM] năm [YYYY]** - **[Sapo 5W1H: 35-55 chữ, trả lời Ai, Làm gì, Ở đâu, Khi nào, Tại sao/Bằng cách nào].**
 
 [Đoạn 1 - Đỉnh tháp ngược: Chi tiết quan trọng nhất của sự kiện, các con số cốt lõi đã được kiểm chứng.]
 
@@ -24,7 +24,7 @@
 [60-80 chữ giới thiệu ngắn gọn lịch sử hình thành, lĩnh vực hoạt động, quy mô và sứ mệnh.]
 
 **Thông tin liên hệ báo chí:**
-[Họ tên người phụ trách] – [Chức vụ] | Email: [email@domain.vn] | SĐT: [09xx.xxx.xxx]
+[Họ tên người phụ trách] - [Chức vụ] | Email: [email@domain.vn] | SĐT: [09xx.xxx.xxx]
 ```
 
 ## Mẫu 2: Khung Tin Tức Tháp Ngược (Inverted Pyramid News Brief)
@@ -37,15 +37,15 @@
 - **Thân bài đoạn 3:** Bối cảnh liên quan và tác động tới người dân/doanh nghiệp.
 ```
 
-## Ví Dụ Hoàn Chỉnh (Worked Example — Thông Cáo Báo Chí Ra Mắt Quỹ Học Bổng)
+## Ví Dụ Hoàn Chỉnh (Worked Example - Thông Cáo Báo Chí Ra Mắt Quỹ Học Bổng)
 
 **THÔNG CÁO BÁO CHÍ** *(Phát hành ngay)*
 
 # Tập đoàn Công nghệ Việt An trao 500 suất học bổng STEM cho học sinh vùng cao
 
-**HÀ NỘI, ngày 17 tháng 04 năm 2026** – **Sáng 17/4 tại Hà Nội, Tập đoàn Công nghệ Việt An phối hợp cùng Quỹ Khuyến học Việt Nam chính thức công bố chương trình học bổng “Ươm mầm STEM 2026” trị giá 5 tỷ đồng, dành cho 500 học sinh THPT có hoàn cảnh khó khăn tại 10 tỉnh miền núi phía Bắc.**
+**HÀ NỘI, ngày 17 tháng 04 năm 2026** - **Sáng 17/4 tại Hà Nội, Tập đoàn Công nghệ Việt An phối hợp cùng Quỹ Khuyến học Việt Nam chính thức công bố chương trình học bổng “Ươm mầm STEM 2026” trị giá 5 tỷ đồng, dành cho 500 học sinh THPT có hoàn cảnh khó khăn tại 10 tỉnh miền núi phía Bắc.**
 
-Theo ban tổ chức, mỗi suất học bổng trị giá 10 triệu đồng, bao gồm chi phí học tập trong năm học 2026–2027 và một bộ thiết bị thực hành lập trình cơ bản. Ngoài hỗ trợ tài chính, các học sinh được chọn sẽ tham gia khóa tập huấn trực tuyến về tư duy khoa học máy tính do đội ngũ kỹ sư tình nguyện của Việt An hướng dẫn trong 12 tuần.
+Theo ban tổ chức, mỗi suất học bổng trị giá 10 triệu đồng, bao gồm chi phí học tập trong năm học 2026-2027 và một bộ thiết bị thực hành lập trình cơ bản. Ngoài hỗ trợ tài chính, các học sinh được chọn sẽ tham gia khóa tập huấn trực tuyến về tư duy khoa học máy tính do đội ngũ kỹ sư tình nguyện của Việt An hướng dẫn trong 12 tuần.
 
 Chương trình được triển khai trong bối cảnh nhu cầu tiếp cận giáo dục công nghệ tại các địa phương vùng sâu, vùng xa còn nhiều hạn chế về cơ sở vật chất. Danh sách nhận học bổng được xét duyệt thông qua Sở Giáo dục và Đào tạo các địa phương dựa trên kết quả học tập và hoàn cảnh gia đình.
 
@@ -56,6 +56,6 @@ Dự kiến, đợt trao học bổng đầu tiên sẽ diễn ra vào tháng 8/
 ---
 **Về Tập đoàn Công nghệ Việt An:** Thành lập năm 2015, Việt An hoạt động trong lĩnh vực phát triển phần mềm và giải pháp chuyển đổi số doanh nghiệp với hơn 800 nhân sự tại Hà Nội, Đà Nẵng và TP.HCM.
 
-**Thông tin liên hệ báo chí:** Bà Lê Thanh Mai – Trưởng phòng Truyền thông | Email: `press@vietan.vn` | SĐT: `0912.345.678`
+**Thông tin liên hệ báo chí:** Bà Lê Thanh Mai - Trưởng phòng Truyền thông | Email: `press@vietan.vn` | SĐT: `0912.345.678`
 
 *(Ghi chú biên tập: Đề xuất đính kèm 02 ảnh chụp lễ ký kết/trao bảng tượng trưng và 01 infographic phân bổ 500 suất học bổng theo 10 tỉnh.)*

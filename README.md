@@ -1,6 +1,6 @@
-# AI Báo Chí (`AI-30`)
+# AI Báo Chí
 
-> **Soạn tin tức và thông cáo báo chí.** — Dành cho **Biên tập viên** | Phân nhóm: **Việt Nam** | Danh mục: `Writing, Marketing, Made for Vietnam`
+> **Soạn tin tức và thông cáo báo chí.** - Dành cho **Biên tập viên** | Phân nhóm: **Việt Nam** | Danh mục: `Writing, Marketing, Made for Vietnam`
 
 Soạn tin tức và thông cáo báo chí.
 
@@ -23,8 +23,8 @@ Soạn tin tức và thông cáo báo chí.
 
 ## Tài liệu bên trong
 
-- [skills/ai-bao-chi/SKILL.md](./skills/ai-bao-chi/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-bao-chi/references/templates.md](./skills/ai-bao-chi/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-bao-chi/SKILL.md](./skills/ai-bao-chi/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-bao-chi/references/templates.md](./skills/ai-bao-chi/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +46,5 @@ Chép thư mục `skills/ai-bao-chi/` vào thư mục skills tương ứng (`~/.
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

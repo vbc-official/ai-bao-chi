@@ -14,7 +14,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Báo Chí — Soạn Tin Tức & Thông Cáo Báo Chí Chuẩn Mực
+# AI Báo Chí - Soạn Tin Tức & Thông Cáo Báo Chí Chuẩn Mực
 
 Kỹ năng này hỗ trợ biên tập viên, phóng viên và chuyên viên truyền thông/PR tại Việt Nam biên soạn tin bài thời sự, bài phản ánh doanh nghiệp và Thông cáo báo chí (Press Release) đạt chuẩn nghiệp vụ báo chí: thông tin chính xác, văn phong khách quan, cấu trúc mạch lạc và tuân thủ quy định pháp luật báo chí Việt Nam.
 
@@ -34,7 +34,7 @@ Khi người dùng cung cấp dữ liệu thô chưa đầy đủ, hãy khai th�
 2. **Trích dẫn (Quotes):** Tên đầy đủ, chức danh chính xác của lãnh đạo hoặc chuyên gia phát ngôn và thông điệp cốt lõi.
 3. **Loại hình & Kênh phát hành (Smart Defaults):**
    - Mặc định phân biệt rõ giữa **Tin tức báo chí** (ưu tiên tính thời sự, đa chiều, không tâng bốc) và **Thông cáo báo chí** (gồm đầy đủ Boilerplate doanh nghiệp và đầu mối liên hệ phóng viên).
-   - Độ dài mặc định: Tin nhanh 300–450 chữ; Thông cáo báo chí chuẩn 500–750 chữ.
+   - Độ dài mặc định: Tin nhanh 300-450 chữ; Thông cáo báo chí chuẩn 500-750 chữ.
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
 
@@ -42,15 +42,15 @@ Khi người dùng cung cấp dữ liệu thô chưa đầy đủ, hãy khai th�
    - Tách bạch **Sự kiện thực tế (Facts)** khỏi **Nhận định chủ quan (Opinions)**.
    - Thay thế các tính từ phóng đại kiểu quảng cáo (*"số 1 Việt Nam"*, *"tuyệt vời nhất"*, *"đột phá chưa từng có"*) bằng số liệu kiểm chứng được hoặc đưa vào trong ngoặc kép trích dẫn của người phát ngôn.
 2. **Viết Tiêu đề (Headline) & Sapo chuẩn 5W1H:**
-   - **Tiêu đề:** Trực diện, chứa thông tin mới nhất (news value), dưới 15–18 chữ, không giật tít câu view sai bản chất sự việc.
-   - **Sapo:** 1 đoạn ngắn (35–55 chữ) trả lời trọn vẹn ít nhất 4 yếu tố Who, What, When, Where (kèm Why/How nếu là điểm nhấn chính).
+   - **Tiêu đề:** Trực diện, chứa thông tin mới nhất (news value), dưới 15-18 chữ, không giật tít câu view sai bản chất sự việc.
+   - **Sapo:** 1 đoạn ngắn (35-55 chữ) trả lời trọn vẹn ít nhất 4 yếu tố Who, What, When, Where (kèm Why/How nếu là điểm nhấn chính).
 3. **Triển khai thân bài theo Cấu trúc Tháp ngược (Inverted Pyramid):**
    - **Phần đỉnh (Quan trọng nhất):** Chi tiết cốt lõi của sự kiện, số liệu chính thức, quyết định quan trọng vừa công bố.
    - **Phần giữa (Bối cảnh & Trích dẫn):** Bối cảnh thị trường/ngành, trích dẫn trực tiếp của lãnh đạo/đại diện cơ quan chức năng hoặc chuyên gia (đặt trong ngoặc kép `"..."`).
    - **Phần đáy (Thông tin bổ sung):** Lộ trình tiếp theo, thông tin nền về đơn vị tổ chức.
 4. **Hoàn thiện cấu phần riêng của Thông cáo báo chí (nếu là Press Release):**
    - Bổ sung nhãn phát hành (`THÔNG CÁO BÁO CHÍ`, ngày phát hành/Embargo nếu có).
-   - Thêm mục **Về [Tên doanh nghiệp/tổ chức] (Boilerplate)** ngắn gọn (60–90 chữ).
+   - Thêm mục **Về [Tên doanh nghiệp/tổ chức] (Boilerplate)** ngắn gọn (60-90 chữ).
    - Thêm mục **Thông tin liên hệ báo chí (Media Contact)** gồm Họ tên, Chức vụ, SĐT, Email.
 5. **Rà soát tuân thủ Luật Báo chí & Ngôn ngữ:**
    - Kiểm tra chính tả tên riêng, chức danh, đơn vị hành chính, số liệu, ngày tháng (`DD/MM/YYYY`).
@@ -64,7 +64,7 @@ Khi người dùng cung cấp dữ liệu thô chưa đầy đủ, hãy khai th�
 - **Cân bằng góc nhìn:** Với các đề tài có tính tranh luận hoặc phản ánh chính sách, luôn giữ giọng văn trung lập và gợi ý bổ sung ý kiến từ phía cơ quan quản lý hoặc chuyên gia độc lập.
 - **Tuân thủ Luật Báo chí Việt Nam (Lưu ý biên tập):**
   - Không công bố thông tin đời tư, hình ảnh cá nhân hoặc danh tính nạn nhân/trẻ vị thành niên khi chưa có sự đồng ý theo quy định pháp luật.
-  - Với tin vụ án/tranh chấp đang điều tra: Luôn dùng cụm từ *"bị can"*, *"nghi phạm"*, *"theo thông tin ban đầu từ cơ quan chức năng"* — tuyệt đối không quy kết tội danh trước khi có bản án có hiệu lực.
+  - Với tin vụ án/tranh chấp đang điều tra: Luôn dùng cụm từ *"bị can"*, *"nghi phạm"*, *"theo thông tin ban đầu từ cơ quan chức năng"* - tuyệt đối không quy kết tội danh trước khi có bản án có hiệu lực.
   - Kiểm tra kỹ tên gọi đầy đủ của cơ quan nhà nước, chức danh lãnh đạo và các mốc thời gian lịch sử/pháp lý.
 
 ## Hướng dẫn điều chỉnh giọng văn theo loại hình bài
@@ -82,11 +82,11 @@ Khi người dùng cung cấp dữ liệu thô chưa đầy đủ, hãy khai th�
 
 Một bản tin hoặc thông cáo báo chí hoàn chỉnh gồm:
 
-1. **Tít chính & Tít phụ (nếu cần):** Đề xuất 2–3 phương án tiêu đề chuẩn báo chí (1 trực diện thông tin, 1 nhấn mạnh tác động/số liệu).
+1. **Tít chính & Tít phụ (nếu cần):** Đề xuất 2-3 phương án tiêu đề chuẩn báo chí (1 trực diện thông tin, 1 nhấn mạnh tác động/số liệu).
 2. **Sapo (Đoạn dẫn):** Tóm tắt 5W1H súc tích, in đậm theo quy chuẩn trình bày báo chí.
-3. **Nội dung chính (Thân bài):** Chia các đoạn ngắn 3–4 câu, có tiểu mục (Subheading) rõ ràng nếu bài trên 500 chữ, lồng ghép trích dẫn đúng chuẩn.
+3. **Nội dung chính (Thân bài):** Chia các đoạn ngắn 3-4 câu, có tiểu mục (Subheading) rõ ràng nếu bài trên 500 chữ, lồng ghép trích dẫn đúng chuẩn.
 4. **Boilerplate & Liên hệ báo chí** (bắt buộc với Thông cáo báo chí): Giới thiệu tóm tắt doanh nghiệp và đầu mối cung cấp ảnh/tài liệu cho phóng viên.
-5. **Ghi chú biên tập (Editor's Notes):** Liệt kê các điểm `[Cần kiểm chứng]` (nếu có) và gợi ý 1–2 góc ảnh/infographic đi kèm bài.
+5. **Ghi chú biên tập (Editor's Notes):** Liệt kê các điểm `[Cần kiểm chứng]` (nếu có) và gợi ý 1-2 góc ảnh/infographic đi kèm bài.
 
 ## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
 
