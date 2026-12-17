@@ -16,6 +16,8 @@ metadata:
 
 # AI Báo Chí - Soạn Tin Tức & Thông Cáo Báo Chí Chuẩn Mực
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này hỗ trợ biên tập viên, phóng viên và chuyên viên truyền thông/PR tại Việt Nam biên soạn tin bài thời sự, bài phản ánh doanh nghiệp và Thông cáo báo chí (Press Release) đạt chuẩn nghiệp vụ báo chí: thông tin chính xác, văn phong khách quan, cấu trúc mạch lạc và tuân thủ quy định pháp luật báo chí Việt Nam.
 
 ## Khi nào kích hoạt (When to Use)
