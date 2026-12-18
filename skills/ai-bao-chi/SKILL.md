@@ -1,23 +1,23 @@
 ---
 name: ai-bao-chi
 description: >-
-  Use when applying AI Báo Chí: Soạn tin tức báo chí theo cấu trúc tháp ngược (Inverted Pyramid), viết Sapo chuẩn 5W1H và biên tập Thông cáo báo chí (Press Release) chuẩn PR tại Việt Nam, đảm bảo ngôn ngữ khách quan và tuân thủ Luật Báo chí.
+  Kích hoạt khi: Soạn tin tức báo chí theo cấu trúc tháp ngược (Inverted Pyramid), viết Sapo chuẩn 5W1H và biên tập Thông cáo báo chí (Press Release) chuẩn PR tại Việt Nam, đảm bảo ngôn ngữ khách quan và tuân thủ Luật Báo chí.
 ---
 
 # AI Báo Chí - Soạn Tin Tức & Thông Cáo Báo Chí Chuẩn Mực
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Kỹ năng này hỗ trợ biên tập viên, phóng viên và chuyên viên truyền thông/PR tại Việt Nam biên soạn tin bài thời sự, bài phản ánh doanh nghiệp và Thông cáo báo chí (Press Release) đạt chuẩn nghiệp vụ báo chí: thông tin chính xác, văn phong khách quan, cấu trúc mạch lạc và tuân thủ quy định pháp luật báo chí Việt Nam.
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Cần chuyển hóa biên bản sự kiện, số liệu báo cáo hoặc thông tin nội bộ thành một **bản tin tức** đăng báo điện tử, tạp chí hoặc cổng thông tin doanh nghiệp.
 - Cần soạn **Thông cáo báo chí (Press Release)** cho sự kiện ra mắt sản phẩm, ký kết hợp tác chiến lược, công bố kết quả kinh doanh, giải thưởng hoặc xử lý khủng hoảng truyền thông.
 - Cần rút gọn hoặc viết lại đoạn **Sapo (Lead)** theo đúng công thức **5W1H** để giữ chân độc giả ngay trong 3 giây đầu tiên.
 - Cần biên tập, hiệu đính bài viết có sẵn để loại bỏ ngôn ngữ quảng cáo lộ liễu, câu chữ cảm tính hoặc thiếu nguồn trích dẫn.
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Khi người dùng cung cấp dữ liệu thô chưa đầy đủ, hãy khai thác hoặc đánh dấu `[Cần kiểm chứng/bổ sung]` cho các yếu tố cốt lõi:
 
@@ -28,7 +28,7 @@ Khi người dùng cung cấp dữ liệu thô chưa đầy đủ, hãy khai th�
    - Mặc định phân biệt rõ giữa **Tin tức báo chí** (ưu tiên tính thời sự, đa chiều, không tâng bốc) và **Thông cáo báo chí** (gồm đầy đủ Boilerplate doanh nghiệp và đầu mối liên hệ phóng viên).
    - Độ dài mặc định: Tin nhanh 300-450 chữ; Thông cáo báo chí chuẩn 500-750 chữ.
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 1. **Xác minh trục thông tin & Loại bỏ thiên kiến:**
    - Tách bạch **Sự kiện thực tế (Facts)** khỏi **Nhận định chủ quan (Opinions)**.
@@ -70,7 +70,7 @@ Khi người dùng cung cấp dữ liệu thô chưa đầy đủ, hãy khai th�
   - Hạn chế dùng từ viết tắt tiếng Anh chưa phổ thông; nếu bắt buộc dùng (ví dụ: `ESG`, `FDI`, `AI`), mở ngoặc giải thích ở lần xuất hiện đầu tiên.
   - Đoạn trích dẫn trực tiếp luôn ghi rõ họ tên và chức danh đầy đủ của người phát ngôn ngay trước hoặc sau dấu ngoặc kép.
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 Một bản tin hoặc thông cáo báo chí hoàn chỉnh gồm:
 
@@ -80,7 +80,7 @@ Một bản tin hoặc thông cáo báo chí hoàn chỉnh gồm:
 4. **Boilerplate & Liên hệ báo chí** (bắt buộc với Thông cáo báo chí): Giới thiệu tóm tắt doanh nghiệp và đầu mối cung cấp ảnh/tài liệu cho phóng viên.
 5. **Ghi chú biên tập (Editor's Notes):** Liệt kê các điểm `[Cần kiểm chứng]` (nếu có) và gợi ý 1-2 góc ảnh/infographic đi kèm bài.
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 Trước khi xuất bản hoặc gửi báo chí, đối chiếu đủ các tiêu chí sau và tham khảo mẫu tại [references/templates.md](./references/templates.md):
 

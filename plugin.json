@@ -1,6 +1,6 @@
 {
   "name": "ai-bao-chi",
-  "displayName": "AI Báo Chí - Draft news articles and press releases | Soạn tin tức và thông cáo báo chí",
+  "displayName": "AI Báo Chí - Soạn tin tức và thông cáo báo chí",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-bao-chi",
   "homepage": "https://github.com/vbc-official",
-  "description": "Draft news articles and press releases. Soạn tin tức và thông cáo báo chí. Target: Editors / Biên tập viên.",
+  "description": "Soạn tin tức và thông cáo báo chí. Đối tượng: Biên tập viên.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần chuyển hóa biên bản sự kiện, số liệu báo cáo hoặc thông tin nội bộ thành một bản tin tức đăng báo điện tử, tạp chí hoặc cổng thông tin doanh nghiệp",

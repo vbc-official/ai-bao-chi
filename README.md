@@ -1,20 +1,20 @@
 # AI Báo Chí
 
-> **EN:** Draft news articles and press releases | **VI:** Soạn tin tức và thông cáo báo chí
-> **Target Users / Đối tượng:** Editors / Biên tập viên | **Group:** Việt Nam | **Categories:** `Writing, Marketing, Made for Vietnam`
+> **Mô tả:** Soạn tin tức và thông cáo báo chí
+> **Đối tượng:** Biên tập viên | **Nhóm:** Việt Nam | **Danh mục:** `Writing, Marketing, Made for Vietnam`
 
-Draft news articles and press releases. Soạn tin tức và thông cáo báo chí.
+Soạn tin tức và thông cáo báo chí.
 
 ---
 
-## When to Use / Khi nào sử dụng
+## Khi nào sử dụng
 
 - Cần chuyển hóa biên bản sự kiện, số liệu báo cáo hoặc thông tin nội bộ thành một **bản tin tức** đăng báo điện tử, tạp chí hoặc cổng thông tin doanh nghiệp.
 - Cần soạn **Thông cáo báo chí (Press Release)** cho sự kiện ra mắt sản phẩm, ký kết hợp tác chiến lược, công bố kết quả kinh doanh, giải thưởng hoặc xử lý khủng hoảng truyền thông.
 - Cần rút gọn hoặc viết lại đoạn **Sapo (Lead)** theo đúng công thức **5W1H** để giữ chân độc giả ngay trong 3 giây đầu tiên.
 - Cần biên tập, hiệu đính bài viết có sẵn để loại bỏ ngôn ngữ quảng cáo lộ liễu, câu chữ cảm tính hoặc thiếu nguồn trích dẫn.
 
-## Workflow / Quy trình thực hiện
+## Quy trình thực hiện
 
 1. **Xác minh trục thông tin & Loại bỏ thiên kiến:**
 2. **Viết Tiêu đề (Headline) & Sapo chuẩn 5W1H:**
@@ -22,35 +22,35 @@ Draft news articles and press releases. Soạn tin tức và thông cáo báo ch
 4. **Hoàn thiện cấu phần riêng của Thông cáo báo chí (nếu là Press Release):**
 5. **Rà soát tuân thủ Luật Báo chí & Ngôn ngữ:**
 
-## Inside This Skill / Tài liệu bên trong
+## Tài liệu bên trong
 
-- [skills/ai-bao-chi/SKILL.md](./skills/ai-bao-chi/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
-- [skills/ai-bao-chi/references/templates.md](./skills/ai-bao-chi/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
+- [skills/ai-bao-chi/SKILL.md](./skills/ai-bao-chi/SKILL.md) - Tài liệu hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và tiêu chuẩn kiểm tra.
+- [skills/ai-bao-chi/references/templates.md](./skills/ai-bao-chi/references/templates.md) - Biểu mẫu và ví dụ thực tế sẵn sàng áp dụng.
 
 ---
 
-## Installation / Cài đặt
+## Hướng dẫn cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-bao-chi.git
 ```
 
-### Antigravity (Plugin)
-Copy `ai-bao-chi/` into your plugins directory / Chép thư mục `ai-bao-chi/` vào:
+### Antigravity (Dạng Plugin)
+Chép thư mục `ai-bao-chi/` vào thư mục plugins:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-bao-chi\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-bao-chi/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
-Copy `skills/ai-bao-chi/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Dạng Skill độc lập)
+Chép thư mục `skills/ai-bao-chi/` vào `~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án của bạn.
 
 ---
 
-## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+## Chức năng Cốt lõi
 
-1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-bao-chi/SKILL.md` and bilingual templates in `skills/ai-bao-chi/references/templates.md`.
-2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+1. **Thực thi AI có cấu trúc:** Nạp toàn bộ quy trình vận hành trong `skills/ai-bao-chi/SKILL.md` và biểu mẫu chuẩn tại `skills/ai-bao-chi/references/templates.md`.
+2. **Kiểm tra dữ liệu đầu vào:** Xác thực các trường ngữ cảnh bắt buộc (`goal`, `context`, `audience`, `outputFormat`) trước khi thực thi.
 
-### Sample Prompts / Câu lệnh mẫu
+### Câu lệnh mẫu
 - *"Cần chuyển hóa biên bản sự kiện, số liệu báo cáo hoặc thông tin nội bộ thành một bản tin tức đăng báo điện tử, tạp chí hoặc cổng thông tin doanh nghiệp"*
 - *"Cần soạn Thông cáo báo chí (Press Release) cho sự kiện ra mắt sản phẩm, ký kết hợp tác chiến lược, công bố kết quả kinh doanh, giải thưởng hoặc xử lý khủng hoảng truyền thông"*
 - *"Cần rút gọn hoặc viết lại đoạn Sapo (Lead) theo đúng công thức 5W1H để giữ chân độc giả ngay trong 3 giây đầu tiên"*
@@ -72,7 +72,7 @@ Mẫu HTML/CSS in A4 chuẩn được đính kèm tại `templates/mau-van-ban-a
 
 ---
 
-## License / Giấy phép
+## Giấy phép
 
-Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
-Published by [Vietnam Enterprise Community Development Co., Ltd. (VBC)](https://github.com/vbc-official).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Bản quyền (c) 2026 Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC).
+Xuất bản bởi [Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC)](https://github.com/vbc-official).
