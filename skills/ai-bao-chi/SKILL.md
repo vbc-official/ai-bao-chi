@@ -1,17 +1,7 @@
 ---
 name: ai-bao-chi
-description: "Soạn tin tức báo chí theo cấu trúc tháp ngược (Inverted Pyramid), viết Sapo chuẩn 5W1H và biên tập Thông cáo báo chí (Press Release) chuẩn PR tại Việt Nam, đảm bảo ngôn ngữ khách quan và tuân thủ Luật Báo chí."
-metadata:
-  code: "AI-30"
-  title: "AI Báo Chí"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Biên tập viên"
-  menu_categories:
-    - "Writing"
-    - "Marketing"
-    - "Made for Vietnam"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Báo Chí: Soạn tin tức báo chí theo cấu trúc tháp ngược (Inverted Pyramid), viết Sapo chuẩn 5W1H và biên tập Thông cáo báo chí (Press Release) chuẩn PR tại Việt Nam, đảm bảo ngôn ngữ khách quan và tuân thủ Luật Báo chí.
 ---
 
 # AI Báo Chí - Soạn Tin Tức & Thông Cáo Báo Chí Chuẩn Mực

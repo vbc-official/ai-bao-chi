@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-bao-chi",
-  "homepage": "https://github.com/vbc-official/ai-bao-chi",
+  "homepage": "https://github.com/vbc-official",
   "description": "Draft news articles and press releases. Soạn tin tức và thông cáo báo chí. Target: Editors / Biên tập viên.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
